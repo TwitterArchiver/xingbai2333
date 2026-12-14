@@ -1,0 +1,380 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1744679108737712128",
+    "conversation_id": "2126984420439773547",
+    "created_at": "2026-11-29T15:33:40.000Z",
+    "display_text_range": [
+      16,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T16:33:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127063453512917155"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1735017872353808385",
+          "start": 0,
+          "username": "whitecloud_ybw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127063453512917155",
+    "in_reply_to_user_id": "1735017872353808385",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126984420439773547",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@whitecloud_ybw 好熟悉！雯雯来南宁了嘛！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2126984302399483904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSQ9CtacAAbQ6G.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2126984317180293120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSQ95xbsAASQ3a.jpg",
+        "width": 4096
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2126984332619427840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSQ-zSaMAAXHRw.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2126984353716768768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSRAB4aEAAsvS-.jpg",
+        "width": 3072
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2126984372142387200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSRBGhasAAVR5Z.jpg",
+        "width": 4096
+      },
+      {
+        "height": 2586,
+        "media_key": "3_2126984386566651904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSRB8QbgAAEUds.jpg",
+        "width": 3514
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2126984400743346176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSRCxEasAArDKd.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1744679108737712128",
+        "conversation_id": "2126984420439773547",
+        "created_at": "2026-11-29T15:33:40.000Z",
+        "display_text_range": [
+          16,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T16:33:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127063453512917155"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1735017872353808385",
+              "start": 0,
+              "username": "whitecloud_ybw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127063453512917155",
+        "in_reply_to_user_id": "1735017872353808385",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126984420439773547",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@whitecloud_ybw 好熟悉！雯雯来南宁了嘛！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126984302399483904",
+            "3_2126984317180293120",
+            "3_2126984332619427840",
+            "3_2126984353716768768",
+            "3_2126984372142387200",
+            "3_2126984386566651904",
+            "3_2126984400743346176"
+          ]
+        },
+        "author_id": "1735017872353808385",
+        "conversation_id": "2126984420439773547",
+        "created_at": "2026-11-29T10:19:37.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T11:19:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126984420439773547"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HC0bM67T0I",
+              "end": 65,
+              "expanded_url": "https://x.com/whitecloud_ybw/status/2126984420439773547/photo/1",
+              "media_key": "3_2126984302399483904",
+              "start": 42,
+              "url": "https://t.co/HC0bM67T0I"
+            },
+            {
+              "display_url": "pic.x.com/HC0bM67T0I",
+              "end": 65,
+              "expanded_url": "https://x.com/whitecloud_ybw/status/2126984420439773547/photo/2",
+              "media_key": "3_2126984317180293120",
+              "start": 42,
+              "url": "https://t.co/HC0bM67T0I"
+            },
+            {
+              "display_url": "pic.x.com/HC0bM67T0I",
+              "end": 65,
+              "expanded_url": "https://x.com/whitecloud_ybw/status/2126984420439773547/photo/3",
+              "media_key": "3_2126984332619427840",
+              "start": 42,
+              "url": "https://t.co/HC0bM67T0I"
+            },
+            {
+              "display_url": "pic.x.com/HC0bM67T0I",
+              "end": 65,
+              "expanded_url": "https://x.com/whitecloud_ybw/status/2126984420439773547/photo/4",
+              "media_key": "3_2126984353716768768",
+              "start": 42,
+              "url": "https://t.co/HC0bM67T0I"
+            },
+            {
+              "display_url": "pic.x.com/HC0bM67T0I",
+              "end": 65,
+              "expanded_url": "https://x.com/whitecloud_ybw/status/2126984420439773547/photo/5",
+              "media_key": "3_2126984372142387200",
+              "start": 42,
+              "url": "https://t.co/HC0bM67T0I"
+            },
+            {
+              "display_url": "pic.x.com/HC0bM67T0I",
+              "end": 65,
+              "expanded_url": "https://x.com/whitecloud_ybw/status/2126984420439773547/photo/6",
+              "media_key": "3_2126984386566651904",
+              "start": 42,
+              "url": "https://t.co/HC0bM67T0I"
+            },
+            {
+              "display_url": "pic.x.com/HC0bM67T0I",
+              "end": 65,
+              "expanded_url": "https://x.com/whitecloud_ybw/status/2126984420439773547/photo/7",
+              "media_key": "3_2126984400743346176",
+              "start": 42,
+              "url": "https://t.co/HC0bM67T0I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126984420439773547",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126984302399483904"
+          },
+          {
+            "media_key": "3_2126984317180293120"
+          },
+          {
+            "media_key": "3_2126984332619427840"
+          },
+          {
+            "media_key": "3_2126984353716768768"
+          },
+          {
+            "media_key": "3_2126984372142387200"
+          },
+          {
+            "media_key": "3_2126984386566651904"
+          },
+          {
+            "media_key": "3_2126984400743346176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 208,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "高级的城建和充满活力的烟火气硬是把一个二三线城市打扮成了国际大都市\n\n火车站除外。 https://t.co/HC0bM67T0I"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-09T11:14:57.000Z",
+        "description": "会一直默默的视奸你们所有人喵(发现你啦!)\n//08//158-1cm?kg(石墩子!)//无证含糖qwq\n//愿所有人都能被温柔对待~//咱不涉政喵!!!\n//在家躺尸ing//欢迎大家来找咱贴贴喵~~~\n//同类互fo喵喵~~(不是也会看情况回fo啦!!)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xingbai233",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xingbai233",
+                "start": 0,
+                "url": "https://t.co/vAqHVL18fS"
+              }
+            ]
+          }
+        },
+        "id": "1744679108737712128",
+        "is_identity_verified": false,
+        "location": "Nya～（匿名搞丢了…）",
+        "most_recent_tweet_id": "2127063453512917155",
+        "name": "星白🏳️‍⚧️",
+        "pinned_tweet_id": "2060660435687534650",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1744679108737712128/1765308476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114010840185892865/SPp1s9cf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1758,
+          "following_count": 793,
+          "like_count": 10377,
+          "listed_count": 2,
+          "media_count": 254,
+          "tweet_count": 3382
+        },
+        "url": "https://t.co/vAqHVL18fS",
+        "username": "xingbai2333",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-13T19:24:40.000Z",
+        "description": "尹白雯☁️ A cloud in the sky shaped like my love for you.大一企鹅/已成年小朋友/hrt25.7.23/桂林/友善回fo/南极洲观察员@MZiyu81757",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 102,
+                "start": 91,
+                "username": "MZiyu81757"
+              }
+            ]
+          }
+        },
+        "id": "1735017872353808385",
+        "is_identity_verified": false,
+        "location": "南极洲…或者就在你身侧",
+        "most_recent_tweet_id": "2126984607346405861",
+        "name": "尹家小白雯",
+        "pinned_tweet_id": "2060885474701672690",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1735017872353808385/1762649605",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2008360696917225476/5TXcHSHg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 867,
+          "following_count": 657,
+          "like_count": 8776,
+          "listed_count": 0,
+          "media_count": 171,
+          "tweet_count": 1363
+        },
+        "url": "",
+        "username": "whitecloud_ybw",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

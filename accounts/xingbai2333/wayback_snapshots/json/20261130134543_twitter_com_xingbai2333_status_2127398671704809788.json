@@ -1,0 +1,284 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1744679108737712128",
+    "conversation_id": "2127074840201056278",
+    "created_at": "2026-11-30T13:45:43.000Z",
+    "display_text_range": [
+      13,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T14:45:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127398671704809788"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1771831647320801280",
+          "start": 0,
+          "username": "xi_mo_jiang"
+        }
+      ],
+      "urls": [
+        {
+          "description": "流行りの記憶で、年齢を当てる。最後に1回だけ「あなたは〇〇歳です。」と言い切る。",
+          "display_url": "kepigame.com/games/nenrei.h…",
+          "end": 36,
+          "expanded_url": "https://kepigame.com/games/nenrei.html",
+          "images": [
+            {
+              "height": 630,
+              "url": "https://pbs.twimg.com/news_img/2127360241054728192/3U4DLcRR?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2127360241054728192/3U4DLcRR?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 13,
+          "status": 200,
+          "title": "【公式】あなたの年齢を当てます｜流行りの記憶で年齢当て｜KEPIGAME",
+          "unwound_url": "https://kepigame.com/games/nenrei.html",
+          "url": "https://t.co/Deoqzcfvxl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127398671704809788",
+    "in_reply_to_user_id": "1771831647320801280",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127080306385854954",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xi_mo_jiang https://t.co/Deoqzcfvxl"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1744679108737712128",
+        "conversation_id": "2127074840201056278",
+        "created_at": "2026-11-30T13:45:43.000Z",
+        "display_text_range": [
+          13,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T14:45:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127398671704809788"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1771831647320801280",
+              "start": 0,
+              "username": "xi_mo_jiang"
+            }
+          ],
+          "urls": [
+            {
+              "description": "流行りの記憶で、年齢を当てる。最後に1回だけ「あなたは〇〇歳です。」と言い切る。",
+              "display_url": "kepigame.com/games/nenrei.h…",
+              "end": 36,
+              "expanded_url": "https://kepigame.com/games/nenrei.html",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2127360241054728192/3U4DLcRR?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2127360241054728192/3U4DLcRR?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 13,
+              "status": 200,
+              "title": "【公式】あなたの年齢を当てます｜流行りの記憶で年齢当て｜KEPIGAME",
+              "unwound_url": "https://kepigame.com/games/nenrei.html",
+              "url": "https://t.co/Deoqzcfvxl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127398671704809788",
+        "in_reply_to_user_id": "1771831647320801280",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127080306385854954",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xi_mo_jiang https://t.co/Deoqzcfvxl"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1771831647320801280",
+        "conversation_id": "2127074840201056278",
+        "created_at": "2026-11-29T16:40:38.000Z",
+        "display_text_range": [
+          13,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T17:40:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127080306385854954"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1744679108737712128",
+              "start": 0,
+              "username": "xingbai2333"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127080306385854954",
+        "in_reply_to_user_id": "1744679108737712128",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 30,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127074840201056278",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xingbai2333 这是什么网站？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-09T11:14:57.000Z",
+        "description": "会一直默默的视奸你们所有人喵(发现你啦!)\n//08//158-1cm?kg(石墩子!)//无证含糖qwq\n//愿所有人都能被温柔对待~//咱不涉政喵!!!\n//在家躺尸ing//欢迎大家来找咱贴贴喵~~~\n//同类互fo喵喵~~(不是也会看情况回fo啦!!)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xingbai233",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xingbai233",
+                "start": 0,
+                "url": "https://t.co/vAqHVL18fS"
+              }
+            ]
+          }
+        },
+        "id": "1744679108737712128",
+        "is_identity_verified": false,
+        "location": "Nya～（匿名搞丢了…）",
+        "most_recent_tweet_id": "2127398671704809788",
+        "name": "星白🏳️‍⚧️",
+        "pinned_tweet_id": "2060660435687534650",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1744679108737712128/1765308476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114010840185892865/SPp1s9cf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1760,
+          "following_count": 793,
+          "like_count": 10383,
+          "listed_count": 2,
+          "media_count": 255,
+          "tweet_count": 3388
+        },
+        "url": "https://t.co/vAqHVL18fS",
+        "username": "xingbai2333",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-24T09:29:32.000Z",
+        "description": "09/non-binary(non-binaire) they.them(iel.lo) /资本主义左翼/社会民主主义/语言爱好者（罗曼语族爱好者）/化学，生物及其衍生学科爱好者/永远的杭州/永恒的室宿一/Gemini/Google\n声明不反共，不反资，只反苏俄朝",
+        "id": "1771831647320801280",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127379120312979885",
+        "name": "汐沫or山竹 室宿一",
+        "pinned_tweet_id": "2126804244343013742",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1771831647320801280/1727803710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072261259794268161/G6IO0KTm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 488,
+          "following_count": 1366,
+          "like_count": 234,
+          "listed_count": 1,
+          "media_count": 51,
+          "tweet_count": 1032
+        },
+        "url": "",
+        "username": "xi_mo_jiang",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

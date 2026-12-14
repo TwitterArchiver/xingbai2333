@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1744679108737712128",
+    "conversation_id": "2121635305065173321",
+    "created_at": "2026-11-15T04:57:47.000Z",
+    "display_text_range": [
+      12,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T05:57:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121829995458728129"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2053166119406731264",
+          "start": 0,
+          "username": "kojimaboss"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121829995458728129",
+    "in_reply_to_user_id": "2053166119406731264",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121635305065173321",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kojimaboss 姐姐生日快乐哦！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2555,
+        "media_key": "3_2121635283837816832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXGQDLwWkAADsNi.jpg",
+        "width": 4032
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1744679108737712128",
+        "conversation_id": "2121635305065173321",
+        "created_at": "2026-11-15T04:57:47.000Z",
+        "display_text_range": [
+          12,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T05:57:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121829995458728129"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2053166119406731264",
+              "start": 0,
+              "username": "kojimaboss"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121829995458728129",
+        "in_reply_to_user_id": "2053166119406731264",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121635305065173321",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kojimaboss 姐姐生日快乐哦！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121635283837816832"
+          ]
+        },
+        "author_id": "2053166119406731264",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121635305065173321",
+        "created_at": "2026-11-14T16:04:09.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T17:04:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121635305065173321"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/OyCRrstNpE",
+              "end": 57,
+              "expanded_url": "https://x.com/kojimaboss/status/2121635305065173321/photo/1",
+              "media_key": "3_2121635283837816832",
+              "start": 34,
+              "url": "https://t.co/OyCRrstNpE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121635305065173321",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121635283837816832"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 4574,
+          "like_count": 148,
+          "quote_count": 0,
+          "reply_count": 63,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "来到这世界已经36年咯🎂今后也要继续好好生活🥰好好工作😋好好带娃😆 https://t.co/OyCRrstNpE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-09T11:14:57.000Z",
+        "description": "会一直默默的视奸你们所有人喵(发现你啦!)\n//08//158-1cm?kg(石墩子!)//无证含糖qwq\n//愿所有人都能被温柔对待~//咱不涉政喵!!!\n//在家躺尸ing//欢迎大家来找咱贴贴喵~~~\n//同类互fo喵喵~~(不是也会看情况回fo啦!!)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xingbai233",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xingbai233",
+                "start": 0,
+                "url": "https://t.co/vAqHVL18fS"
+              }
+            ]
+          }
+        },
+        "id": "1744679108737712128",
+        "is_identity_verified": false,
+        "location": "Nya～（匿名搞丢了…）",
+        "most_recent_tweet_id": "2121829995458728129",
+        "name": "星白🏳️‍⚧️",
+        "pinned_tweet_id": "2060660435687534650",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1744679108737712128/1765308476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114010840185892865/SPp1s9cf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1760,
+          "following_count": 783,
+          "like_count": 10352,
+          "listed_count": 2,
+          "media_count": 247,
+          "tweet_count": 3322
+        },
+        "url": "https://t.co/vAqHVL18fS",
+        "username": "xingbai2333",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-09T17:32:48.000Z",
+        "description": "🏳️‍⚧️90后大龄MTF&Trans-les\n🍥持证含糖GAHT🍬2026.03.06💊\n❤️已通关大证2026.09.16(暂不考虑手术)\n👩‍👩‍👦已婚有崽👩‍❤️‍💋‍👩丨毕业多年医学牲👩‍🔬丨\n【B站】渡辺美優紀メ😘",
+        "id": "2053166119406731264",
+        "is_identity_verified": false,
+        "location": "广东广州",
+        "most_recent_tweet_id": "2121818492387098967",
+        "name": "わ藜缦に🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2113946554637906337",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111476311910682624/bLgcrVuH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1419,
+          "following_count": 121,
+          "like_count": 166,
+          "listed_count": 5,
+          "media_count": 37,
+          "tweet_count": 392
+        },
+        "url": "",
+        "username": "kojimaboss",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

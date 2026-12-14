@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1744679108737712128",
+    "conversation_id": "2121427591148216532",
+    "created_at": "2026-11-14T04:10:56.000Z",
+    "display_text_range": [
+      10,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T05:10:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121455818264793483"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1948491531821686784",
+          "start": 0,
+          "username": "JKhromia"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121455818264793483",
+    "in_reply_to_user_id": "1948491531821686784",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121427591148216532",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@JKhromia 黑白双煞（"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1620,
+        "media_key": "3_2121427577273483264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXDTJEgagAA5LN-.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1744679108737712128",
+        "conversation_id": "2121427591148216532",
+        "created_at": "2026-11-14T04:10:56.000Z",
+        "display_text_range": [
+          10,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T05:10:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121455818264793483"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1948491531821686784",
+              "start": 0,
+              "username": "JKhromia"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121455818264793483",
+        "in_reply_to_user_id": "1948491531821686784",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121427591148216532",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JKhromia 黑白双煞（"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121427577273483264"
+          ]
+        },
+        "author_id": "1948491531821686784",
+        "conversation_id": "2121427591148216532",
+        "created_at": "2026-11-14T02:18:46.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T03:18:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121427591148216532"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/v9V8yFhvZg",
+              "end": 48,
+              "expanded_url": "https://x.com/JKhromia/status/2121427591148216532/photo/1",
+              "media_key": "3_2121427577273483264",
+              "start": 25,
+              "url": "https://t.co/v9V8yFhvZg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121427591148216532",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121427577273483264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 1333,
+          "like_count": 76,
+          "quote_count": 0,
+          "reply_count": 13,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "不知道大家更喜欢黑丝还是白丝…\n所以只好都穿了！ https://t.co/v9V8yFhvZg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-09T11:14:57.000Z",
+        "description": "会一直默默的视奸你们所有人喵(发现你啦!)\n//08//158-1cm?kg(石墩子!)//无证含糖qwq\n//愿所有人都能被温柔对待~//咱不涉政喵!!!\n//在家躺尸ing//欢迎大家来找咱贴贴喵~~~\n//同类互fo喵喵~~(不是也会看情况回fo啦!!)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xingbai233",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xingbai233",
+                "start": 0,
+                "url": "https://t.co/vAqHVL18fS"
+              }
+            ]
+          }
+        },
+        "id": "1744679108737712128",
+        "is_identity_verified": false,
+        "location": "Nya～（匿名搞丢了…）",
+        "most_recent_tweet_id": "2121455818264793483",
+        "name": "星白🏳️‍⚧️",
+        "pinned_tweet_id": "2060660435687534650",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1744679108737712128/1765308476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114010840185892865/SPp1s9cf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1756,
+          "following_count": 781,
+          "like_count": 10340,
+          "listed_count": 2,
+          "media_count": 246,
+          "tweet_count": 3310
+        },
+        "url": "https://t.co/vAqHVL18fS",
+        "username": "xingbai2333",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T21:12:45.000Z",
+        "description": "希望能让大家感到治愈",
+        "id": "1948491531821686784",
+        "is_identity_verified": false,
+        "location": "Jönköping",
+        "most_recent_tweet_id": "2121427591148216532",
+        "name": "杰西",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948491531821686784/1753391758",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1948492298196537344/h2f1gt-R_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 124,
+          "following_count": 165,
+          "like_count": 83,
+          "listed_count": 1,
+          "media_count": 8,
+          "tweet_count": 17
+        },
+        "url": "",
+        "username": "JKhromia",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

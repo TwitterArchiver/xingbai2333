@@ -1,0 +1,264 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1744679108737712128",
+    "conversation_id": "2110324217808142546",
+    "created_at": "2026-10-15T13:55:46.000Z",
+    "display_text_range": [
+      10,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T14:55:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110731358628933785"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1405150311333826564",
+          "start": 0,
+          "username": "Jaro_Vup"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110731358628933785",
+    "in_reply_to_user_id": "1405150311333826564",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110570415374663955",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Jaro_Vup 红外在头顶"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 977,
+        "media_key": "3_2110570405849423873",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUpAmhIbYAE-r5O.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1744679108737712128",
+        "conversation_id": "2110324217808142546",
+        "created_at": "2026-10-15T13:55:46.000Z",
+        "display_text_range": [
+          10,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T14:55:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110731358628933785"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1405150311333826564",
+              "start": 0,
+              "username": "Jaro_Vup"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110731358628933785",
+        "in_reply_to_user_id": "1405150311333826564",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110570415374663955",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Jaro_Vup 红外在头顶"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110570405849423873"
+          ]
+        },
+        "author_id": "1405150311333826564",
+        "conversation_id": "2110324217808142546",
+        "created_at": "2026-10-15T03:16:14.000Z",
+        "display_text_range": [
+          13,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T04:16:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110570415374663955"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1744679108737712128",
+              "start": 0,
+              "username": "xingbai2333"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qbWpi6yXvM",
+              "end": 83,
+              "expanded_url": "https://x.com/Jaro_Vup/status/2110570415374663955/photo/1",
+              "media_key": "3_2110570405849423873",
+              "start": 60,
+              "url": "https://t.co/qbWpi6yXvM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110570415374663955",
+        "in_reply_to_user_id": "1744679108737712128",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110570405849423873"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 7406,
+          "like_count": 32,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110324217808142546",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xingbai2333 红外传感器，控制传统家电的。\n可以通过小爱同学控制非同生态品牌的智能家居，开关灯，开关空调。 https://t.co/qbWpi6yXvM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-09T11:14:57.000Z",
+        "description": "会一直默默的视奸你们所有人喵(发现你啦!)\n//08//158-1cm?kg(石墩子!)//无证含糖qwq\n//愿所有人都能被温柔对待~//咱不涉政喵!!!\n//在家躺尸ing//欢迎大家来找咱贴贴喵~~~\n//同类互fo喵喵~~(不是也会看情况回fo啦!!)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xingbai233",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xingbai233",
+                "start": 0,
+                "url": "https://t.co/vAqHVL18fS"
+              }
+            ]
+          }
+        },
+        "id": "1744679108737712128",
+        "is_identity_verified": false,
+        "location": "Nya～（匿名搞丢了…）",
+        "most_recent_tweet_id": "2110731358628933785",
+        "name": "星白🏳️‍⚧️",
+        "pinned_tweet_id": "2060660435687534650",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1744679108737712128/1765308476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999832423627104256/Td0AZjvd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1763,
+          "following_count": 783,
+          "like_count": 10308,
+          "listed_count": 3,
+          "media_count": 239,
+          "tweet_count": 3253
+        },
+        "url": "https://t.co/vAqHVL18fS",
+        "username": "xingbai2333",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-06-16T13:08:43.000Z",
+        "description": "中文,English.Jaro here! I Love Olympus cameras,so you can call me Olympus Chan!",
+        "id": "1405150311333826564",
+        "is_identity_verified": false,
+        "location": "Tianjin, the Chinese mainland",
+        "most_recent_tweet_id": "2110657528585666607",
+        "name": "Jaro_Olympusちゃん",
+        "pinned_tweet_id": "2106005395689071005",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1405150311333826564/1733303950",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1864237953679335424/iRCxoC3g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 233,
+          "following_count": 506,
+          "like_count": 1164,
+          "listed_count": 2,
+          "media_count": 210,
+          "tweet_count": 1357
+        },
+        "url": "",
+        "username": "Jaro_Vup",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

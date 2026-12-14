@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1744679108737712128",
+    "conversation_id": "2126873661420486881",
+    "created_at": "2026-11-29T15:33:57.000Z",
+    "display_text_range": [
+      11,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T16:33:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127063521804636496"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2093680597285900289",
+          "start": 0,
+          "username": "ivekyyOWO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127063521804636496",
+    "in_reply_to_user_id": "2093680597285900289",
+    "lang": "it",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126873661420486881",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ivekyyOWO ciallo～"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1744679108737712128",
+        "conversation_id": "2126873661420486881",
+        "created_at": "2026-11-29T15:33:57.000Z",
+        "display_text_range": [
+          11,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T16:33:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127063521804636496"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2093680597285900289",
+              "start": 0,
+              "username": "ivekyyOWO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127063521804636496",
+        "in_reply_to_user_id": "2093680597285900289",
+        "lang": "it",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126873661420486881",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ivekyyOWO ciallo～"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2093680597285900289",
+        "conversation_id": "2126873661420486881",
+        "created_at": "2026-11-29T02:59:30.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T03:59:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126873661420486881"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126873661420486881",
+        "lang": "it",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1757,
+          "like_count": 34,
+          "quote_count": 0,
+          "reply_count": 21,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "ciallo～"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-09T11:14:57.000Z",
+        "description": "会一直默默的视奸你们所有人喵(发现你啦!)\n//08//158-1cm?kg(石墩子!)//无证含糖qwq\n//愿所有人都能被温柔对待~//咱不涉政喵!!!\n//在家躺尸ing//欢迎大家来找咱贴贴喵~~~\n//同类互fo喵喵~~(不是也会看情况回fo啦!!)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xingbai233",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xingbai233",
+                "start": 0,
+                "url": "https://t.co/vAqHVL18fS"
+              }
+            ]
+          }
+        },
+        "id": "1744679108737712128",
+        "is_identity_verified": false,
+        "location": "Nya～（匿名搞丢了…）",
+        "most_recent_tweet_id": "2127063521804636496",
+        "name": "星白🏳️‍⚧️",
+        "pinned_tweet_id": "2060660435687534650",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1744679108737712128/1765308476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114010840185892865/SPp1s9cf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1758,
+          "following_count": 793,
+          "like_count": 10378,
+          "listed_count": 2,
+          "media_count": 254,
+          "tweet_count": 3383
+        },
+        "url": "https://t.co/vAqHVL18fS",
+        "username": "xingbai2333",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-29T12:43:04.000Z",
+        "description": "我是小念 可以这样称呼我\n希望不要随意拿取我的图片…qwq\n感谢大家喜欢(～﹃～)~zZ",
+        "id": "2093680597285900289",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126980285803983090",
+        "name": "ive",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2093680597285900289/1795187056",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123794501311614978/z5KQfhIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 758,
+          "following_count": 13,
+          "like_count": 39,
+          "listed_count": 1,
+          "media_count": 26,
+          "tweet_count": 38
+        },
+        "url": "",
+        "username": "ivekyyOWO",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
